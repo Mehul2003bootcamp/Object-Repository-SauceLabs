@@ -1,0 +1,12 @@
+
+ChromeDriver = ./ChromeDriverJars/chromedriver.exe
+EdgeDriver   = ./EdgeDriverJars/msedgedriver.exe
+FirefoxDriver= ./FirefoxDriverJars/geckodriver.exe
+
+baseUrl = https://accounts.saucelabs.com/am/XUI/#login/
+
+Uname  = idToken1
+Pword  = idToken2
+SignInbtn = //input[@id='loginButton_0']
+
+FileLocation = ./Apache Test Data/Test data file.xlsx
